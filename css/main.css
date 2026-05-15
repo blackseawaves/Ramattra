@@ -1,0 +1,381 @@
+@import url("https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Playwrite+DE+SAS:wght@100..400&family=Playwrite+NO:wght@100..400&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,
+li {
+    list-style: none;
+}
+a {
+    color: #2f2d2d;
+    text-decoration: none;
+}
+.wrap {
+    background-color: #333;
+}
+/* 공통영역 */
+.inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    /* background-color: rgb(255, 223, 223); */
+}
+section {
+    padding: 50px 0;
+}
+section h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+/* 전체레이아웃 */
+/* 상단 */
+.header {
+    background-color: #fff;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+}
+.header-top {
+    width: 100%;
+}
+.util {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 20px;
+}
+.util a:hover {
+    text-decoration: underline;
+}
+.header-bt {
+    display: flex;
+    justify-content: space-between;
+}
+.gnb {
+    display: flex;
+    align-items: center;
+    width: 60%;
+}
+.gnb li {
+    width: calc(100% / 5);
+    text-align: center;
+}
+.gnb li a {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 50px;
+}
+.gnb li:hover a {
+    background-color: #333;
+    color: #f63535;
+}
+/* 비주얼 */
+figure {
+    position: relative;
+    width: 100%;
+    height: 1100px;
+
+    background-color: #333;
+}
+/* video */
+figure video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    opacity: 0.3;
+}
+/* 비디오 내용 */
+.video-txt {
+    position: relative;
+    padding-top: 17%;
+    color: #fff;
+}
+.video-txt h2 {
+    font-size: 120px;
+    font-family: "Bruno Ace SC", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+.video-txt h2.R-name {
+    color: rgb(219, 21, 219);
+}
+.video-txt > .txtbox {
+    display: flex;
+}
+.video-txt p {
+    width: 50%;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+.video-txt a {
+    display: block;
+    width: 300px;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+    font-family: "Bruno Ace SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    border: 1px solid #fff;
+}
+.header-bt h1 img {
+    width: 48px;
+}
+.header-bt h1 {
+    line-height: 100%;
+    padding: 10px;
+    gap: 10px;
+    font-family: "Bruno Ace SC", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+.video-txt a:hover {
+    background: linear-gradient(to right, #343434, #feb47b);
+    color: #fff;
+}
+
+/* news */
+.news {
+}
+.news-wrap,
+.work-wrap {
+    display: flex;
+    gap: 20px;
+}
+.news-wrap li,
+.work-wrap li {
+    position: relative;
+    width: calc(100% / 4);
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #a223ab;
+    box-shadow: 5px 5px #fff;
+}
+.pic {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+
+    /* 추가된 Flexbox 코드 */
+    display: flex;
+    justify-content: center; /* 가로 중앙 정렬 */
+    align-items: center; /* 세로 중앙 정렬 */
+}
+
+.pic img {
+    width: 60%;
+    display: block;
+    transition: all 0.3s;
+    /* object-position과 주석 처리된 복잡한 코드는 모두 삭제해도 됩니다 */
+}
+.pic:hover img {
+    transform: scale(1.2);
+}
+.news-wrap h3 {
+    background-color: #ff35d3;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+.news-wrap p {
+    margin-top: 18px;
+    padding: 10px 5px 20px 5px;
+    font-size: 12px;
+    line-height: 1.6;
+    border-radius: 20px;
+    font-weight: 800;
+    background-color: #ffffff;
+    color: #4e4c4c;
+}
+/* 작품 */
+.work-wrap img {
+    width: 100%;
+    display: block;
+}
+.badge {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background-color: #f00;
+    color: #fff;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 20px;
+}
+.play {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    width: 60px;
+    color: #333;
+    line-height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 24px;
+}
+.overay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    transition: 0.3s;
+}
+.work-wrap .pic:hover .overay {
+    opacity: 1;
+}
+.content {
+    padding: 10px;
+}
+.content h3 {
+    color: #fff;
+    text-align: center;
+    font-size: 25px;
+}
+.content p {
+    color: #fff;
+    text-align: center;
+    font-weight: 500;
+}
+.content button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(212, 0, 255);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    color: #fff;
+    margin-top: 15px;
+    font-weight: 500;
+}
+/* 스킬 */
+.skills {
+    background-color: #2e2e2e;
+}
+.skill-content {
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(83, 19, 111);
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.inner h2 {
+    color: #fff;
+}
+.title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.title i {
+    font-size: 30px;
+}
+.skills h2 {
+    margin-bottom: 0;
+}
+.bar {
+    width: 100%;
+    height: 20px;
+    background-color: rgb(46, 38, 38);
+    border-radius: 20px;
+    overflow: hidden;
+}
+/* 움직이는 막대 */
+.fill {
+    height: 100%;
+    background-color: rgb(39, 13, 13);
+    width: 0%;
+    /* animation : 사용할 애니메이션이름 실행시간 끝난후 마지막 상태유지 */
+    animation: fillAni 2s forwards;
+    border-radius: 20px;
+}
+/* 각각 길이 */
+.html {
+    max-width: 90%;
+    background-color: rgb(253, 18, 191);
+}
+.css {
+    max-width: 70%;
+    background-color: rgb(255, 98, 50);
+}
+.js {
+    max-width: 100%;
+    background-color: rgb(169, 255, 99);
+}
+/* 애니메이션 */
+@keyframes fillAni {
+    from {
+        width: 0%;
+    }
+    to {
+        width: 100%;
+    }
+}
+/* 부모 박스의 크기를 지정합니다. 원하는 크기로 변경하세요. */
+.video-box {
+    width: 100%;
+    max-width: 800px; /* 원하는 박스의 최대 가로 크기 */
+    height: 300px; /* 원하는 박스의 세로 크기 */
+    background-color: #000; /* 빈 공간이 생길 경우 배경색 */
+
+    /* 💡 중앙 정렬을 위한 마법의 3줄 (Flexbox) */
+    display: flex;
+    justify-content: center; /* 가로(수평) 중앙 정렬 */
+    align-items: center; /* 세로(수직) 중앙 정렬 */
+
+    overflow: hidden; /* 박스를 삐져나가는 부분 숨김 */
+}
+
+.video-box video {
+    width: 100%;
+    height: 100%;
+
+    /* 
+         * 꽉 채우고 싶으면 cover
+         * 잘리는 부분 없이 다 보여주고 싶으면 contain 
+         */
+    object-fit: cover;
+
+    /* 비디오 자체의 포커스를 정중앙으로 맞춤 (기본값이지만 명시해두면 좋습니다) */
+    object-position: center;
+}
+.upper a {
+    color: #ffffff;
+    font-weight: 400;
+}
+.ft-logo {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
+.upper ul {
+    display: flex;
+    gap: 20px;
+}
+.lower {
+    margin-top: 20px;
+    color: #999;
+    font-size: 12px;
+}
+address {
+    font-style: normal;
+}
+.lower p {
+    line-height: 2.5;
+}
